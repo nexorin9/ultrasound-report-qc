@@ -1,0 +1,79 @@
+{
+  "_note": "脱敏样例投递（本轮事件源，仅用于验证，不是最终对接方式）。标识一律用占位符，不写真实检查号、报告版本号、患者姓名或日期。正式事件规范见 src/listener/queue.py 的 EVENT_FIELDS。",
+  "event": {
+    "event_id": "<EXAMPLE_EVENT_ID>",
+    "event_type": "new_report",
+    "accession": "<EXAMPLE_ACCESSION>",
+    "report_version_id": "<EXAMPLE_REPORT_VERSION_ID>",
+    "study_uid": "<EXAMPLE_STUDY_UID>",
+    "received_at": "<EXAMPLE_RECEIVED_AT>",
+    "source": "sample_delivery"
+  },
+  "exam": {
+    "accession": "<EXAMPLE_ACCESSION>",
+    "exam_type": "超声",
+    "reporter": "<EXAMPLE_REPORTER>"
+  },
+  "report_version": {
+    "report_version_id": "<EXAMPLE_REPORT_VERSION_ID>",
+    "accession": "<EXAMPLE_ACCESSION>",
+    "report_text": "肝外形正常，胆囊壁增厚，双肾未见异常，肝径 12.0 cm。",
+    "report_done_at": "<EXAMPLE_REPORT_DONE_AT>"
+  },
+  "image_package": {
+    "study_uid": "<EXAMPLE_STUDY_UID>",
+    "accession": "<EXAMPLE_ACCESSION>",
+    "instance_count": 2,
+    "acquired_at": "<EXAMPLE_ACQUIRED_AT>",
+    "device_manufacturer": "<EXAMPLE_DEVICE>",
+    "device_model": "<EXAMPLE_DEVICE_MODEL>"
+  },
+  "instances": [
+    {
+      "instance_uid": "<EXAMPLE_INSTANCE_UID_1>",
+      "study_uid": "<EXAMPLE_STUDY_UID>",
+      "series_uid": "<EXAMPLE_SERIES_UID_1>",
+      "series_description": "肝"
+    },
+    {
+      "instance_uid": "<EXAMPLE_INSTANCE_UID_2>",
+      "study_uid": "<EXAMPLE_STUDY_UID>",
+      "series_uid": "<EXAMPLE_SERIES_UID_2>",
+      "series_description": "双肾"
+    }
+  ],
+  "profile_items": [
+    {"profile_name": "超声常规", "profile_item": "肝", "required": 1, "organ": "肝"},
+    {"profile_name": "超声常规", "profile_item": "胆囊", "required": 1, "organ": "胆囊"},
+    {"profile_name": "超声常规", "profile_item": "双肾", "required": 1, "organ": "双肾"},
+    {"profile_name": "超声常规", "profile_item": "肝径", "required": 1, "organ": "肝"}
+  ],
+  "entries": [
+    {
+      "entry_id": "<EXAMPLE_ENTRY_1>",
+      "accession": "<EXAMPLE_ACCESSION>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_ID>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "text_offset": 0
+    },
+    {
+      "entry_id": "<EXAMPLE_ENTRY_2>",
+      "accession": "<EXAMPLE_ACCESSION>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_ID>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "text_offset": 6
+    },
+    {
+      "entry_id": "<EXAMPLE_ENTRY_3>",
+      "accession": "<EXAMPLE_ACCESSION>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_ID>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 19
+    }
+  ]
+}

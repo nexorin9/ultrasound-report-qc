@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>超声报告条目对照质控系统 · 当日队列</title>
+  <style>
+    :root { --bg: #F4F6F8; --panel: #FFFFFF; --ink: #1B2733; --line: #E4E8EC; }
+    body { margin: 0; background: var(--bg); color: var(--ink);
+           font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { padding: 16px; }
+    h1 { font-size: 18px; margin: 0 0 12px; }
+    h2 { font-size: 15px; margin: 20px 0 10px; }
+    table { border-collapse: collapse; width: 100%; background: var(--panel); }
+    th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .mono { font-family: "JetBrains Mono", monospace; font-size: 13px; }
+    .s-queued { color: #8A94A0; }
+    .s-processed { color: #2E7D5B; }
+    .s-failed { color: #C0392B; }
+    .warn { background: #FDF3F2; }
+    .tag { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; }
+    .tag.miss { background: #C0392B; color: #FFFFFF; }
+    .tag.hold { background: #E8A33D; color: #3A2A0C; }
+    .legend { margin-top: 16px; font-size: 13px; color: #5A6570; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>当日队列（事件台账）</h1>
+  <table>
+    <tr><th>事件</th><th>检查号</th><th>报告版本</th><th>图像包</th><th>到达时间</th><th>状态</th><th>处理时间</th><th>错误码</th></tr>
+    {% for r in rows %}
+    <tr>
+      <td class="mono">{{ r.event_id }}</td>
+      <td class="mono">{{ r.accession }}</td>
+      <td class="mono">{{ r.report_version_id }}</td>
+      <td class="mono">{{ r.study_uid }}</td>
+      <td class="mono">{{ r.received_at }}</td>
+      <td class="mono s-{{ r.status }}">{{ r.status }}</td>
+      <td class="mono">{{ r.processed_at or '' }}</td>
+      <td class="mono">{{ r.error_code or '' }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <h2>规则守门告警（口径待确认，未判定）</h2>
+  <table>
+    <tr><th>检查号</th><th>告警码</th><th>口径</th><th>说明</th><th>时间</th></tr>
+    {% for w in warnings %}
+    <tr class="warn">
+      <td class="mono">{{ w.accession }}</td>
+      <td class="mono s-failed">{{ w.warning_code }}</td>
+      <td>{{ w.profile_name or '' }}</td>
+      <td>{{ w.detail }}</td>
+      <td class="mono">{{ w.created_at }}</td>
+    </tr>
+    {% else %}
+    <tr><td colspan="5">本轮没有守门告警。</td></tr>
+    {% endfor %}
+  </table>
+
+  <h2>条目状态</h2>
+  <table>
+    <tr><th>条目</th><th>类型</th><th>原文</th><th>映射结果</th><th>判定来源</th><th>置信</th><th>标记</th><th>状态</th></tr>
+    {% for e in entries %}
+    <tr>
+      <td class="mono">{{ e.entry_id }}</td>
+      <td>{{ e.entry_kind }}</td>
+      <td>{{ e.entry_text }}</td>
+      <td class="mono">{{ e.mapped_instance_uid or '未映射' }}</td>
+      <td>{{ e.decision_source or '' }}</td>
+      <td class="mono">{{ '%.2f' % e.confidence if e.confidence is not none else '' }}</td>
+      <td>
+        {% if e.missing %}<span class="tag miss">缺项归因</span>
+        {% elif e.gate_hold %}<span class="tag hold">口径待确认 · 暂不判定</span>
+        {% endif %}
+      </td>
+      <td class="mono">{{ e.status }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <p class="legend">
+    状态色：待对照 #8A94A0 / 待确认 #E8A33D / 已确认 #2E7D5B / 已回写 #1F5FBF / 缺项告警 #C0392B。
+    「口径待确认 · 暂不判定」表示图像包图像数与院内切面清单条目数对不上（见上表告警），
+    系统只提示不判定，等科室确认清单后再看这条到底是不是缺项。
+    本页是最小常驻服务首屏（当日队列一行 + 确认动作）；三栏工作台与按事件增量刷新由后续任务补齐。
+    确认动作只推进条目状态到「已确认」，不生成诊断或治疗建议，也不代签。
+  </p>
+</main>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# 敏感与运行时文件
+.env
+venv/
+.venv/
+node_modules/
+target/
+dist/
+build/
+coverage/
+.next/
+logs/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+
+# round 元数据，不进入发布内容
+score.json
+
+# 运行产物与缓存（保留必要脱敏样例）
+data/*
+!data/samples/
+!data/samples/**
+reports/
+
+# qrcode.jpg 属于发布内容，不排除

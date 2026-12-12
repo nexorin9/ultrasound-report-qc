@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>超声报告条目对照质控系统 · 当日队列</title>
+  <link rel="stylesheet" href="/static/tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: var(--text-base); }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .app { max-width: 1440px; margin: 0 auto; padding: var(--space-4); }
+    header h1 { font-size: var(--text-xl); margin: 0 0 var(--space-2); }
+    /* 心跳条：监听在线 + 最近事件，数据来自状态表，不由前端伪造 */
+    .heartbeat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+                 padding: var(--space-2) var(--space-3); font-size: var(--text-sm); color: var(--ink-2);
+                 display: flex; gap: var(--space-4); align-items: center; margin-bottom: var(--space-3); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: var(--space-1); }
+    .dot.online { background: var(--state-confirmed); }
+    /* 顶部四个状态计数条 */
+    .counts { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gutter); margin-bottom: var(--space-4); }
+    .count-card { background: var(--panel); border: 1px solid var(--line); border-left-width: 4px;
+                  border-radius: var(--radius); padding: var(--space-3) var(--space-4); }
+    .count-card .label { font-size: var(--text-sm); color: var(--ink-2); }
+    .count-card .value { font-size: var(--text-xl); font-variant-numeric: tabular-nums; margin-top: var(--space-1); }
+    .count-card[data-state="待对照"] { border-left-color: var(--state-pending); }
+    .count-card[data-state="待确认"] { border-left-color: var(--state-review); }
+    .count-card[data-state="已确认"] { border-left-color: var(--state-confirmed); }
+    .count-card[data-state="已回写"] { border-left-color: var(--state-written); }
+    /* 三栏布局，16px 栏距 */
+    .cols { display: grid; grid-template-columns: 260px minmax(0, 1fr) 300px; gap: var(--gutter); align-items: start; }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); min-height: 240px; }
+    .panel h2 { font-size: var(--text-base); margin: 0; padding: var(--space-3);
+                border-bottom: 1px solid var(--line); }
+    .list { list-style: none; margin: 0; padding: var(--space-1); }
+    .list li { min-height: var(--row-h); padding: var(--space-2) var(--space-3); border-radius: var(--radius);
+               cursor: pointer; border: 1px solid transparent; font-size: var(--text-sm); }
+    .list li:hover { background: var(--bg); }
+    .list li:focus-visible, button:focus-visible, input:focus-visible, a:focus-visible {
+      outline: 2px solid var(--ring); outline-offset: 2px; }
+    .list li[aria-current="true"] { background: var(--bg); border-color: var(--ring); }
+    .state-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: var(--space-2); }
+    .s-待对照, .s-未判定 { background: var(--state-undecided); }
+    .s-待确认 { background: var(--state-review); }
+    .s-已确认 { background: var(--state-confirmed); }
+    .s-已回写 { background: var(--state-written); }
+    .empty { color: var(--ink-2); font-size: var(--text-sm); padding: var(--space-4); text-align: center; }
+    /* 中间栏：逐条对照表，表头粘性 */
+    table { border-collapse: collapse; width: 100%; }
+    thead th { position: sticky; top: 0; background: var(--panel); z-index: 1; text-align: left;
+               font-size: var(--text-xs); color: var(--ink-2); padding: var(--space-2) var(--space-3);
+               border-bottom: 1px solid var(--line); white-space: nowrap; }
+    tbody td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line);
+               font-size: var(--text-sm); vertical-align: top; }
+    tr.missing td { background: #FDF3F2; }
+    .thumb { width: var(--thumb-w); height: var(--thumb-h); border: 1px solid var(--line);
+             border-radius: var(--radius); object-fit: cover; background: var(--bg); }
+    .tag { display: inline-block; padding: 1px var(--space-2); border-radius: 10px; font-size: var(--text-xs); }
+    .tag.miss { color: #FFFFFF; background: var(--state-alert); }
+    .tag.hold { color: #3A2A0C; background: var(--state-review); }
+    .tag.undecided { color: var(--ink-2); background: var(--bg); border: 1px solid var(--line); }
+    /* 右栏确认面板 */
+    .panel-body { padding: var(--space-3); }
+    .field { margin-bottom: var(--space-3); }
+    .field label { display: block; font-size: var(--text-sm); margin-bottom: var(--space-1); }
+    .field input { width: 100%; height: 36px; padding: 0 var(--space-2); font-family: var(--font-sans);
+                   font-size: var(--text-base); border: 1px solid var(--line); border-radius: var(--radius); }
+    .field input:disabled { color: var(--ink-2); background: var(--bg); }
+    button.primary { height: 36px; padding: 0 var(--space-4); background: var(--state-written); color: #FFFFFF;
+                     border: none; border-radius: var(--radius); font-size: var(--text-base); cursor: pointer; }
+    button.primary:hover { filter: brightness(0.94); }
+    button.primary:active { transform: translateY(1px); }
+    button.primary:disabled { background: var(--state-pending); cursor: not-allowed; }
+    .kv { display: grid; grid-template-columns: 88px 1fr; gap: var(--space-2); font-size: var(--text-sm);
+          margin-bottom: var(--space-2); }
+    .kv dt { color: var(--ink-2); }
+    .kv dd { margin: 0; word-break: break-all; }
+    /* 底部运行摘要 */
+    .summary { margin-top: var(--space-4); padding: var(--space-3); background: var(--panel);
+               border: 1px solid var(--line); border-radius: var(--radius); font-size: var(--text-sm); color: var(--ink-2); }
+    .flags { margin-top: var(--space-2); font-size: var(--text-sm); }
+    .flag-line { padding: var(--space-1) 0; }
+    .flag-line code { font-family: var(--font-mono); color: var(--state-alert); }
+    .warn-banner { padding: var(--space-2) var(--space-3); margin-bottom: var(--space-2);
+                   background: #FDF3F2; border: 1px solid var(--state-alert); border-radius: var(--radius);
+                   font-size: var(--text-sm); }
+    .toast { position: fixed; right: var(--space-4); bottom: var(--space-4); background: var(--ink); color: #FFFFFF;
+             padding: var(--space-3); border-radius: var(--radius); font-size: var(--text-sm); display: none; }
+    .toast.show { display: block; }
+    @media (max-width: 1024px) { .cols { grid-template-columns: 1fr; } .counts { grid-template-columns: repeat(2, 1fr); } }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+  </style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>超声报告条目对照质控系统 · 当日队列</h1>
+    <div class="heartbeat" id="heartbeat" role="status" aria-live="polite">
+      <span><span class="dot online"></span>监听在线</span>
+      <span>最近事件 <span class="mono">&lt;EXAMPLE_RECEIVED_AT&gt;</span></span>
+      <span>队列中 <span class="mono">0</span> 条待处理</span>
+    </div>
+    <div class="counts">
+      
+      <div class="count-card" data-state="待对照">
+        <div class="label">待对照</div>
+        <div class="value" data-count="待对照">0</div>
+      </div>
+      
+      <div class="count-card" data-state="待确认">
+        <div class="label">待确认</div>
+        <div class="value" data-count="待确认">3</div>
+      </div>
+      
+      <div class="count-card" data-state="已确认">
+        <div class="label">已确认</div>
+        <div class="value" data-count="已确认">0</div>
+      </div>
+      
+      <div class="count-card" data-state="已回写">
+        <div class="label">已回写</div>
+        <div class="value" data-count="已回写">0</div>
+      </div>
+      
+    </div>
+  </header>
+
+  <div class="flags" id="flags">
+    
+    <div class="warn-banner" data-code="PROFILE_COUNT_MISMATCH">
+      守门告警 <code>PROFILE_COUNT_MISMATCH</code>：检查号 &lt;EXAMPLE_ACCESSION&gt; — 图像包 &lt;EXAMPLE_STUDY_UID&gt; 图像数 2 与清单「超声常规」条目数 4 不符
+    </div>
+    
+    
+    <div class="flag-line" data-flag-accession="&lt;EXAMPLE_ACCESSION&gt;">
+      检查号 <span class="mono">&lt;EXAMPLE_ACCESSION&gt;</span>：
+      
+      
+      <span class="tag hold">口径不符 · 暂不判定</span>
+      
+      
+    </div>
+    
+  </div>
+
+  <div class="cols">
+    <!-- 左栏：当日队列 -->
+    <section class="panel" aria-label="当日队列">
+      <h2>当日队列（检查号已脱敏）</h2>
+      <ul class="list" id="queue-list">
+        
+        <li data-accession="&lt;EXAMPLE_ACCESSION&gt;" data-version="&lt;EXAMPLE_REPORT_VERSION_ID&gt;"
+            tabindex="0" role="button" aria-current="false">
+          <span class="state-dot s-待确认"></span>
+          <span class="mono">&lt;EXAMPLE_ACCESSION&gt;</span><br>
+          <span>超声 · 3 条</span>
+        </li>
+        
+      </ul>
+    </section>
+
+    <!-- 中间栏：条目与缩略图逐条对照 -->
+    <section class="panel" aria-label="条目与图像对照">
+      <h2>条目对照 · <span class="mono">—</span></h2>
+      <div style="overflow:auto; max-height: 640px;">
+        <table>
+          <thead><tr><th>条目</th><th>原文</th><th>对应图像</th><th>来源/置信</th><th>标记</th><th>状态</th><th>缩略图</th></tr></thead>
+          <tbody id="entry-body">
+            
+            <tr data-entry-id="&lt;EXAMPLE_ENTRY_1&gt;" class="">
+              <td class="mono">&lt;EXAMPLE_ENTRY_1&gt;</td>
+              <td>肝</td>
+              <td class="mono">&lt;EXAMPLE_INSTANCE_UID_1&gt;</td>
+              <td class="mono">rule 0.60</td>
+              <td>
+                
+              </td>
+              <td class="mono"><span class="state-dot s-待确认"></span>待确认</td>
+              <td><span class="empty">未脱敏，未生成</span></td>
+            </tr>
+            
+            <tr data-entry-id="&lt;EXAMPLE_ENTRY_2&gt;" class="">
+              <td class="mono">&lt;EXAMPLE_ENTRY_2&gt;</td>
+              <td>胆囊</td>
+              <td class="mono">NO_MATCH</td>
+              <td class="mono">rule 0.00</td>
+              <td>
+                <span class="tag hold">口径待确认</span>
+                
+              </td>
+              <td class="mono"><span class="state-dot s-待确认"></span>待确认</td>
+              <td><span class="empty">未脱敏，未生成</span></td>
+            </tr>
+            
+            <tr data-entry-id="&lt;EXAMPLE_ENTRY_3&gt;" class="">
+              <td class="mono">&lt;EXAMPLE_ENTRY_3&gt;</td>
+              <td>肝径 12.0 cm</td>
+              <td class="mono">&lt;EXAMPLE_INSTANCE_UID_1&gt;</td>
+              <td class="mono">rule 0.60</td>
+              <td>
+                
+              </td>
+              <td class="mono"><span class="state-dot s-待确认"></span>待确认</td>
+              <td><span class="empty">未脱敏，未生成</span></td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 右栏：确认面板 -->
+    <aside class="panel" aria-label="确认面板">
+      <h2>确认面板</h2>
+      <div class="panel-body">
+        <dl>
+          <div class="kv"><dt>条目</dt><dd class="mono" id="panel-entry">—</dd></div>
+          <div class="kv"><dt>判定来源</dt><dd id="panel-source">—</dd></div>
+          <div class="kv"><dt>置信</dt><dd class="mono" id="panel-confidence">—</dd></div>
+          <div class="kv"><dt>依据</dt><dd id="panel-basis">—</dd></div>
+          <div class="kv"><dt>状态</dt><dd id="panel-status">—</dd></div>
+        </dl>
+        <div class="field">
+          <label for="confirmer">确认人（报告医师）<span aria-hidden="true"> *</span></label>
+          <input id="confirmer" name="confirmer" autocomplete="off" placeholder="填写报告医师工号">
+        </div>
+        <button class="primary" id="confirm-btn" disabled>确认该条目</button>
+        <p class="flags" id="confirm-hint" role="status" aria-live="polite"></p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="summary" id="summary">运行摘要：处理 0 / 待处理 0；未判定 0；缺项告警 1。</div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var selected = null;
+  var list = document.getElementById('queue-list');
+  var btn = document.getElementById('confirm-btn');
+  var hint = document.getElementById('confirm-hint');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function notify(text) {
+    toast.textContent = text; toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 4000);
+  }
+  function selectRow(li) {
+    Array.prototype.forEach.call(list.querySelectorAll('li[data-accession]'), function (x) {
+      x.setAttribute('aria-current', x === li ? 'true' : 'false');
+    });
+    var accession = li.getAttribute('data-accession');
+    var version = li.getAttribute('data-version');
+    fetch('/api/entries?accession=' + encodeURIComponent(accession) + '&report_version_id=' + encodeURIComponent(version || ''))
+      .then(function (r) { return r.json(); })
+      .then(function (data) { renderEntries(accession, data.entries || []); })
+      .catch(function () { notify('条目加载失败'); });
+  }
+  function renderEntries(accession, entries) {
+    var body = document.getElementById('entry-body');
+    body.innerHTML = '';
+    if (!entries.length) {
+      var tr = document.createElement('tr');
+      var td = document.createElement('td'); td.colSpan = 7; td.className = 'empty';
+      td.textContent = '该检查暂无条目'; tr.appendChild(td); body.appendChild(tr);
+      return;
+    }
+    entries.forEach(function (e) {
+      selected = e.entry_id;
+      var tr = document.createElement('tr');
+      tr.setAttribute('data-entry-id', e.entry_id);
+      if (e.missing) tr.className = 'missing';
+      var cells = [
+        e.entry_id, e.entry_text || '', e.mapped_instance_uid || '—',
+        (e.decision_source || '—') + ' ' + (e.confidence != null ? Number(e.confidence).toFixed(2) : ''),
+        e.missing ? '无对应图像' : (e.gate_hold ? '口径待确认' : (e.undecided ? '未判定' : '')),
+        e.status || ''
+      ];
+      cells.forEach(function (text) { var td = document.createElement('td'); td.textContent = text; tr.appendChild(td); });
+      var tdImg = document.createElement('td');
+      if (e.thumb) {
+        var img = document.createElement('img'); img.className = 'thumb'; img.src = e.thumb; img.alt = '条目对应图像缩略图';
+        tdImg.appendChild(img);
+      } else {
+        var span = document.createElement('span'); span.className = 'empty'; span.textContent = '未脱敏，未生成';
+        tdImg.appendChild(span);
+      }
+      tr.appendChild(tdImg);
+      tr.tabIndex = 0;
+      tr.addEventListener('click', function () { showPanel(e); });
+      tr.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') showPanel(e); });
+      body.appendChild(tr);
+    });
+    showPanel(entries[0]);
+  }
+  function showPanel(e) {
+    selected = e.entry_id;
+    document.getElementById('panel-entry').textContent = e.entry_id || '—';
+    document.getElementById('panel-source').textContent = e.decision_source || '—';
+    document.getElementById('panel-confidence').textContent = e.confidence != null ? Number(e.confidence).toFixed(2) : '—';
+    document.getElementById('panel-basis').textContent = e.basis || '—';
+    document.getElementById('panel-status').textContent = e.status || '—';
+    var canConfirm = e.status === '待确认';
+    btn.disabled = !canConfirm;
+    hint.textContent = canConfirm ? '' : '仅「待确认」条目可确认（当前：' + (e.status || '—') + '）';
+  }
+  list.addEventListener('click', function (ev) {
+    var li = ev.target.closest('li[data-accession]'); if (li) selectRow(li);
+  });
+  list.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Enter') return;
+    var li = ev.target.closest('li[data-accession]'); if (li) selectRow(li);
+  });
+  btn.addEventListener('click', function () {
+    if (!selected) return;
+    var confirmer = document.getElementById('confirmer').value.trim();
+    if (!confirmer) { hint.textContent = '请填写确认人'; return; }
+    fetch('/api/confirm', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ entry_id: selected, confirmer: confirmer, role: 'reporter' })
+    }).then(function (r) { return r.json(); }).then(function (data) {
+      if (data.ok) {
+        notify('已确认：' + data.entry_id);
+        var row = document.querySelector('li[aria-current="true"]');
+        if (row) selectRow(row);
+      } else {
+        hint.textContent = (data.error_code || '确认失败') + '：' + (data.detail || '');
+      }
+    }).catch(function () { notify('确认请求失败'); });
+  });
+  // SSE：新事件到达后刷新计数条与队列（断线由 EventSource 自动重连，补发按 seq 去重）
+  if (window.EventSource) {
+    var es = new EventSource('/events');
+    es.addEventListener('refresh', function (ev) {
+      var data = {}; try { data = JSON.parse(ev.data || '{}'); } catch (e) {}
+      if (data.counts) {
+        Object.keys(data.counts).forEach(function (k) {
+          var el = document.querySelector('[data-count="' + k + '"]');
+          if (el) el.textContent = data.counts[k];
+        });
+      }
+      if (data.refresh_queue) window.location.reload();
+    });
+    es.onerror = function () { /* EventSource 自动重连，状态条保持上次内容 */ };
+  }
+})();
+</script>
+</body>
+</html>

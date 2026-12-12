@@ -1,0 +1,2227 @@
+{
+  "accession": "<EXAMPLE_ACCESSION>",
+  "report_version_id": "<EXAMPLE_REPORT_VERSION>",
+  "study_uid": "<EXAMPLE_STUDY>",
+  "profile_name": "超声腹部常规",
+  "profile_items": [
+    {
+      "profile_item": "肝",
+      "organ": "肝",
+      "required": 1
+    },
+    {
+      "profile_item": "胆囊",
+      "organ": "胆囊",
+      "required": 1
+    },
+    {
+      "profile_item": "双肾",
+      "organ": "肾",
+      "required": 1
+    },
+    {
+      "profile_item": "胰",
+      "organ": "胰",
+      "required": 1
+    },
+    {
+      "profile_item": "脾",
+      "organ": "脾",
+      "required": 1
+    },
+    {
+      "profile_item": "Liver",
+      "organ": "肝",
+      "required": 0
+    },
+    {
+      "profile_item": "髂窝",
+      "organ": "髂窝",
+      "required": 0
+    }
+  ],
+  "instances": [
+    {
+      "instance_uid": "<EXAMPLE_INSTANCE_1>",
+      "series_uid": "<EXAMPLE_SERIES_1>",
+      "series_description": "肝"
+    },
+    {
+      "instance_uid": "<EXAMPLE_INSTANCE_2>",
+      "series_uid": "<EXAMPLE_SERIES_2>",
+      "series_description": "胆囊"
+    },
+    {
+      "instance_uid": "<EXAMPLE_INSTANCE_3>",
+      "series_uid": "<EXAMPLE_SERIES_3>",
+      "series_description": "肾"
+    },
+    {
+      "instance_uid": "<EXAMPLE_INSTANCE_4>",
+      "series_uid": "<EXAMPLE_SERIES_4>",
+      "series_description": "胰"
+    },
+    {
+      "instance_uid": "<EXAMPLE_INSTANCE_5>",
+      "series_uid": "<EXAMPLE_SERIES_5>",
+      "series_description": "髂窝"
+    }
+  ],
+  "segments": [
+    {
+      "segment": "肝：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 0
+    },
+    {
+      "segment": "肝：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 7
+    },
+    {
+      "segment": "肝：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 14
+    },
+    {
+      "segment": "肝：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 21
+    },
+    {
+      "segment": "肝：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 28
+    },
+    {
+      "segment": "肝：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 35
+    },
+    {
+      "segment": "肝：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 42
+    },
+    {
+      "segment": "肝：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 49
+    },
+    {
+      "segment": "肝：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 56
+    },
+    {
+      "segment": "肝：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 63
+    },
+    {
+      "segment": "肝：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 70
+    },
+    {
+      "segment": "肝：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 77
+    },
+    {
+      "segment": "肝：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 84
+    },
+    {
+      "segment": "肝：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 91
+    },
+    {
+      "segment": "肝：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 98
+    },
+    {
+      "segment": "胆囊：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 105
+    },
+    {
+      "segment": "胆囊：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 113
+    },
+    {
+      "segment": "胆囊：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 121
+    },
+    {
+      "segment": "胆囊：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 129
+    },
+    {
+      "segment": "胆囊：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 137
+    },
+    {
+      "segment": "胆囊：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 145
+    },
+    {
+      "segment": "胆囊：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 153
+    },
+    {
+      "segment": "胆囊：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 161
+    },
+    {
+      "segment": "胆囊：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 169
+    },
+    {
+      "segment": "胆囊：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 177
+    },
+    {
+      "segment": "胆囊：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 185
+    },
+    {
+      "segment": "胆囊：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 193
+    },
+    {
+      "segment": "胆囊：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 201
+    },
+    {
+      "segment": "胆囊：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 209
+    },
+    {
+      "segment": "胆囊：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 217
+    },
+    {
+      "segment": "胰：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 225
+    },
+    {
+      "segment": "胰：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 232
+    },
+    {
+      "segment": "胰：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 239
+    },
+    {
+      "segment": "胰：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 246
+    },
+    {
+      "segment": "胰：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 253
+    },
+    {
+      "segment": "胰：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 260
+    },
+    {
+      "segment": "胰：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 267
+    },
+    {
+      "segment": "胰：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 274
+    },
+    {
+      "segment": "胰：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 281
+    },
+    {
+      "segment": "胰：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 288
+    },
+    {
+      "segment": "胰：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 295
+    },
+    {
+      "segment": "胰：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 302
+    },
+    {
+      "segment": "胰：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 309
+    },
+    {
+      "segment": "胰：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 316
+    },
+    {
+      "segment": "胰：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "胰",
+      "expected_instance": "<EXAMPLE_INSTANCE_4>",
+      "expected_missing": false,
+      "offset": 323
+    },
+    {
+      "segment": "髂窝：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 330
+    },
+    {
+      "segment": "髂窝：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 338
+    },
+    {
+      "segment": "髂窝：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 346
+    },
+    {
+      "segment": "髂窝：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 354
+    },
+    {
+      "segment": "髂窝：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 362
+    },
+    {
+      "segment": "髂窝：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 370
+    },
+    {
+      "segment": "髂窝：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 378
+    },
+    {
+      "segment": "髂窝：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 386
+    },
+    {
+      "segment": "髂窝：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 394
+    },
+    {
+      "segment": "髂窝：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 402
+    },
+    {
+      "segment": "髂窝：外形正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 410
+    },
+    {
+      "segment": "髂窝：回声均匀",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 418
+    },
+    {
+      "segment": "髂窝：未见异常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 426
+    },
+    {
+      "segment": "髂窝：大小正常",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 434
+    },
+    {
+      "segment": "髂窝：结构清晰",
+      "category": "A",
+      "dirty": false,
+      "expected_organ": "髂窝",
+      "expected_instance": "<EXAMPLE_INSTANCE_5>",
+      "expected_missing": false,
+      "offset": 442
+    },
+    {
+      "segment": "左肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 450
+    },
+    {
+      "segment": "左肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 458
+    },
+    {
+      "segment": "左肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 466
+    },
+    {
+      "segment": "左肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 474
+    },
+    {
+      "segment": "左肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 482
+    },
+    {
+      "segment": "左肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 490
+    },
+    {
+      "segment": "左肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 498
+    },
+    {
+      "segment": "左肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 506
+    },
+    {
+      "segment": "左肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 514
+    },
+    {
+      "segment": "左肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 522
+    },
+    {
+      "segment": "右肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 530
+    },
+    {
+      "segment": "右肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 538
+    },
+    {
+      "segment": "右肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 546
+    },
+    {
+      "segment": "右肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 554
+    },
+    {
+      "segment": "右肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 562
+    },
+    {
+      "segment": "右肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 570
+    },
+    {
+      "segment": "右肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 578
+    },
+    {
+      "segment": "右肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 586
+    },
+    {
+      "segment": "右肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 594
+    },
+    {
+      "segment": "右肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 602
+    },
+    {
+      "segment": "双肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 610
+    },
+    {
+      "segment": "双肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 618
+    },
+    {
+      "segment": "双肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 626
+    },
+    {
+      "segment": "双肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 634
+    },
+    {
+      "segment": "双肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 642
+    },
+    {
+      "segment": "双肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 650
+    },
+    {
+      "segment": "双肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 658
+    },
+    {
+      "segment": "双肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 666
+    },
+    {
+      "segment": "双肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 674
+    },
+    {
+      "segment": "双肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 682
+    },
+    {
+      "segment": "双侧肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 690
+    },
+    {
+      "segment": "双侧肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 699
+    },
+    {
+      "segment": "双侧肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 708
+    },
+    {
+      "segment": "双侧肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 717
+    },
+    {
+      "segment": "双侧肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 726
+    },
+    {
+      "segment": "双侧肾：外形正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 735
+    },
+    {
+      "segment": "双侧肾：回声均匀",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 744
+    },
+    {
+      "segment": "双侧肾：未见异常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 753
+    },
+    {
+      "segment": "双侧肾：大小正常",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 762
+    },
+    {
+      "segment": "双侧肾：结构清晰",
+      "category": "B",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 771
+    },
+    {
+      "segment": "Liver：外形正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 780
+    },
+    {
+      "segment": "Liver：回声均匀",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 791
+    },
+    {
+      "segment": "Liver：未见异常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 802
+    },
+    {
+      "segment": "Liver：大小正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 813
+    },
+    {
+      "segment": "Liver：结构清晰",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 824
+    },
+    {
+      "segment": "Liver：外形正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 835
+    },
+    {
+      "segment": "Liver：回声均匀",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 846
+    },
+    {
+      "segment": "Liver：未见异常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 857
+    },
+    {
+      "segment": "Liver：大小正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 868
+    },
+    {
+      "segment": "Liver：结构清晰",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 879
+    },
+    {
+      "segment": "Liver：外形正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 890
+    },
+    {
+      "segment": "Liver：回声均匀",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 901
+    },
+    {
+      "segment": "Liver：未见异常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 912
+    },
+    {
+      "segment": "Liver：大小正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 923
+    },
+    {
+      "segment": "Liver：结构清晰",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 934
+    },
+    {
+      "segment": " liver 外形正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 945
+    },
+    {
+      "segment": " liver 回声均匀",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 957
+    },
+    {
+      "segment": " liver 未见异常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 969
+    },
+    {
+      "segment": " liver 大小正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 981
+    },
+    {
+      "segment": " liver 结构清晰",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 993
+    },
+    {
+      "segment": " liver 外形正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1005
+    },
+    {
+      "segment": " liver 回声均匀",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1017
+    },
+    {
+      "segment": " liver 未见异常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1029
+    },
+    {
+      "segment": " liver 大小正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1041
+    },
+    {
+      "segment": " liver 结构清晰",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1053
+    },
+    {
+      "segment": "LIVER：外形正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1065
+    },
+    {
+      "segment": "LIVER：回声均匀",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1076
+    },
+    {
+      "segment": "LIVER：未见异常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1087
+    },
+    {
+      "segment": "LIVER：大小正常",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1098
+    },
+    {
+      "segment": "LIVER：结构清晰",
+      "category": "C",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1109
+    },
+    {
+      "segment": "肝径 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1120
+    },
+    {
+      "segment": "肝径 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1131
+    },
+    {
+      "segment": "肝径 10.8 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1142
+    },
+    {
+      "segment": "肝径 13.2 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1153
+    },
+    {
+      "segment": "肝径 12.6 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1164
+    },
+    {
+      "segment": "肝径 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1175
+    },
+    {
+      "segment": "肝径 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1186
+    },
+    {
+      "segment": "肝径 10.8 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1197
+    },
+    {
+      "segment": "肝径 13.2 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1208
+    },
+    {
+      "segment": "肝径 12.6 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1219
+    },
+    {
+      "segment": "肝径 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1230
+    },
+    {
+      "segment": "肝径 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 1241
+    },
+    {
+      "segment": "胆囊大小 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1252
+    },
+    {
+      "segment": "胆囊大小 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1265
+    },
+    {
+      "segment": "胆囊大小 10.8 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1278
+    },
+    {
+      "segment": "胆囊大小 13.2 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1291
+    },
+    {
+      "segment": "胆囊大小 12.6 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1304
+    },
+    {
+      "segment": "胆囊大小 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1317
+    },
+    {
+      "segment": "胆囊大小 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1330
+    },
+    {
+      "segment": "胆囊大小 10.8 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1343
+    },
+    {
+      "segment": "胆囊大小 13.2 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1356
+    },
+    {
+      "segment": "胆囊大小 12.6 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "胆囊",
+      "expected_instance": "<EXAMPLE_INSTANCE_2>",
+      "expected_missing": false,
+      "offset": 1369
+    },
+    {
+      "segment": "左肾径 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1382
+    },
+    {
+      "segment": "左肾径 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1394
+    },
+    {
+      "segment": "左肾径 10.8 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1406
+    },
+    {
+      "segment": "左肾径 13.2 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1418
+    },
+    {
+      "segment": "左肾径 12.6 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1430
+    },
+    {
+      "segment": "左肾径 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1442
+    },
+    {
+      "segment": "左肾径 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1454
+    },
+    {
+      "segment": "左肾径 10.8 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "肾",
+      "expected_instance": "<EXAMPLE_INSTANCE_3>",
+      "expected_missing": false,
+      "offset": 1466
+    },
+    {
+      "segment": "脾厚 12.0 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1478
+    },
+    {
+      "segment": "脾厚 11.5 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1489
+    },
+    {
+      "segment": "脾厚 10.8 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1500
+    },
+    {
+      "segment": "脾厚 13.2 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1511
+    },
+    {
+      "segment": "脾厚 12.6 cm",
+      "category": "D",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1522
+    },
+    {
+      "segment": "脾：外形正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1533
+    },
+    {
+      "segment": "脾：回声均匀",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1540
+    },
+    {
+      "segment": "脾：未见异常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1547
+    },
+    {
+      "segment": "脾：大小正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1554
+    },
+    {
+      "segment": "脾：结构清晰",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1561
+    },
+    {
+      "segment": "脾：外形正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1568
+    },
+    {
+      "segment": "脾：回声均匀",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1575
+    },
+    {
+      "segment": "脾：未见异常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1582
+    },
+    {
+      "segment": "脾：大小正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1589
+    },
+    {
+      "segment": "脾：结构清晰",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1596
+    },
+    {
+      "segment": "脾：外形正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1603
+    },
+    {
+      "segment": "脾：回声均匀",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1610
+    },
+    {
+      "segment": "脾：未见异常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1617
+    },
+    {
+      "segment": "脾：大小正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1624
+    },
+    {
+      "segment": "脾：结构清晰",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1631
+    },
+    {
+      "segment": "脾：外形正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1638
+    },
+    {
+      "segment": "脾：回声均匀",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1645
+    },
+    {
+      "segment": "脾：未见异常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1652
+    },
+    {
+      "segment": "脾：大小正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1659
+    },
+    {
+      "segment": "脾：结构清晰",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1666
+    },
+    {
+      "segment": "脾：外形正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1673
+    },
+    {
+      "segment": "脾：回声均匀",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1680
+    },
+    {
+      "segment": "脾：未见异常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1687
+    },
+    {
+      "segment": "脾：大小正常",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1694
+    },
+    {
+      "segment": "脾：结构清晰",
+      "category": "E",
+      "dirty": false,
+      "expected_organ": "脾",
+      "expected_instance": "NO_MATCH",
+      "expected_missing": true,
+      "offset": 1701
+    },
+    {
+      "segment": "淋巴结：外形正常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1708
+    },
+    {
+      "segment": "腹腔：回声均匀",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1717
+    },
+    {
+      "segment": "门静脉：未见异常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1725
+    },
+    {
+      "segment": "子宫：大小正常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1734
+    },
+    {
+      "segment": "膀胱：结构清晰",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1742
+    },
+    {
+      "segment": "直肠：外形正常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1750
+    },
+    {
+      "segment": "淋巴结：回声均匀",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1758
+    },
+    {
+      "segment": "腹腔：未见异常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1767
+    },
+    {
+      "segment": "门静脉：大小正常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1775
+    },
+    {
+      "segment": "子宫：结构清晰",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1784
+    },
+    {
+      "segment": "膀胱：外形正常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1792
+    },
+    {
+      "segment": "直肠：回声均匀",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1800
+    },
+    {
+      "segment": "淋巴结：未见异常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1808
+    },
+    {
+      "segment": "腹腔：大小正常",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1817
+    },
+    {
+      "segment": "门静脉：结构清晰",
+      "category": "F",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1825
+    },
+    {
+      "segment": "肝右叶：外形正常",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1834
+    },
+    {
+      "segment": "胆囊颈部：回声均匀",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1843
+    },
+    {
+      "segment": "肾上极：未见异常",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1853
+    },
+    {
+      "segment": "胰体部：大小正常",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1862
+    },
+    {
+      "segment": "肝右叶：结构清晰",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1871
+    },
+    {
+      "segment": "胆囊颈部：外形正常",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1880
+    },
+    {
+      "segment": "肾上极：回声均匀",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1890
+    },
+    {
+      "segment": "胰体部：未见异常",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1899
+    },
+    {
+      "segment": "肝右叶：大小正常",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1908
+    },
+    {
+      "segment": "胆囊颈部：结构清晰",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1917
+    },
+    {
+      "segment": "肾上极：外形正常",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1927
+    },
+    {
+      "segment": "胰体部：回声均匀",
+      "category": "G",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 1936
+    },
+    {
+      "segment": " ",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "EMPTY_FIELD",
+      "offset": 1945
+    },
+    {
+      "segment": " ",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "EMPTY_FIELD",
+      "offset": 1947
+    },
+    {
+      "segment": " ",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "EMPTY_FIELD",
+      "offset": 1949
+    },
+    {
+      "segment": " ",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "EMPTY_FIELD",
+      "offset": 1951
+    },
+    {
+      "segment": " ",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "EMPTY_FIELD",
+      "offset": 1953
+    },
+    {
+      "segment": " ",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "EMPTY_FIELD",
+      "offset": 1955
+    },
+    {
+      "segment": " ",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "EMPTY_FIELD",
+      "offset": 1957
+    },
+    {
+      "segment": "肝径 十二 cm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 1959
+    },
+    {
+      "segment": "肝径 十二 mm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 1968
+    },
+    {
+      "segment": "肝径 十二 cm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 1977
+    },
+    {
+      "segment": "肝径 十二 mm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 1986
+    },
+    {
+      "segment": "肝径 十二 cm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 1995
+    },
+    {
+      "segment": "肝径 十二 mm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 2004
+    },
+    {
+      "segment": "肝径 十二 cm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 2013
+    },
+    {
+      "segment": "肝径 十二 mm",
+      "category": "H",
+      "dirty": true,
+      "expected_code": "INVALID_MEASURE",
+      "offset": 2022
+    },
+    {
+      "segment": "肝：致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密",
+      "category": "I",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 2031
+    },
+    {
+      "segment": "肝：致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密致密",
+      "category": "I",
+      "dirty": false,
+      "expected_organ": "肝",
+      "expected_instance": "<EXAMPLE_INSTANCE_1>",
+      "expected_missing": false,
+      "offset": 6134
+    },
+    {
+      "segment": "骶前：外形正常",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10237
+    },
+    {
+      "segment": "膈上：回声均匀",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10245
+    },
+    {
+      "segment": "腘窝：未见异常",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10253
+    },
+    {
+      "segment": "胼胝：大小正常",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10261
+    },
+    {
+      "segment": "髂凹：结构清晰",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10269
+    },
+    {
+      "segment": "肾盂：外形正常",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10277
+    },
+    {
+      "segment": "肱骨：回声均匀",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10285
+    },
+    {
+      "segment": "颞部：未见异常",
+      "category": "J",
+      "dirty": false,
+      "expected_organ": null,
+      "expected_instance": "NO_MATCH",
+      "expected_missing": false,
+      "offset": 10293
+    }
+  ],
+  "counts": {
+    "segments": 242,
+    "scored": 227,
+    "dirty": 15,
+    "expected_engine_hits": 162,
+    "expected_missing": 30
+  }
+}

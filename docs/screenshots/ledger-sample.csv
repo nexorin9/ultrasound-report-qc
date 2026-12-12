@@ -1,0 +1,4 @@
+﻿entry_id,accession,report_version_id,entry_kind,entry_text,mapped_instance_uid,decision_source,confidence,confirmer,confirmed_at,writeback_result,idempotency_key,status
+<EXAMPLE_ENTRY_1>,<EXAMPLE_ACCESSION>,<EXAMPLE_REPORT_VERSION_ID>,organ,肝,<EXAMPLE_INSTANCE_UID_1>,rule,0.6,<CONFIRMER>,2026-11-26T05:43:17+00:00,,<EXAMPLE_ACCESSION>|<EXAMPLE_REPORT_VERSION_ID>|<EXAMPLE_ENTRY_1>,已确认
+<EXAMPLE_ENTRY_2>,<EXAMPLE_ACCESSION>,<EXAMPLE_REPORT_VERSION_ID>,organ,胆囊,NO_MATCH,rule,0.0,,,,,待确认
+<EXAMPLE_ENTRY_3>,<EXAMPLE_ACCESSION>,<EXAMPLE_REPORT_VERSION_ID>,measure,肝径 12.0 cm,<EXAMPLE_INSTANCE_UID_1>,rule,0.6,,,,,待确认

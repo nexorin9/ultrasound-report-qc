@@ -1,0 +1,4 @@
+event: refresh
+data: {"status": "已确认", "seq": 1, "event_type": "confirmed", "accession": "<EXAMPLE_ACCESSION>"}
+
+: keep-alive

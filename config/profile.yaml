@@ -1,0 +1,57 @@
+# 超声报告条目对照质控 · 院内切面清单（Task 8）
+#
+# 这是「本院超声要做哪几个切面」的唯一口径来源：条目数量不写死在代码里，
+# 科室要增删切面直接改本文件，服务重启（或 QC_PROFILE_PATH 指向新文件）即生效。
+# 生效口径的取法：QC_PROFILE_NAME 环境变量 → 本文件里唯一 active: true 的那份 → 只有一份则用它。
+# 多份清单都没标 active 时服务显式报 PROFILE_CONFIG_INVALID 并继续运行（不替科室猜一份）。
+#
+# 字段口径：
+#   profile_name    清单名（同一套清单一个名字，换套餐就换名）
+#   version         清单版本（换口径就升版本，历史判定不被新版本改写）
+#   effective_from  生效时间（ISO 时间）；报告按 report_done_at 选 <= 它的最新版本
+#   items[].profile_item  切面写法，与报告/序列口径逐字对照时用这个
+#   items[].organ         归到哪个器官口径（缺项归因按 organ 找必查项）
+#   items[].required      true = 必查项；必查项在图像包里没有对应序列时才会进入缺项归因
+#
+# ⚠ 本文件内容为院内示例口径，未经科室确认不得直接作为质控依据。
+# 数量对不上时（图像包图像数 ≠ 清单条目数）系统只告警、不判定缺项 ——
+# 口径没确认就说「少照了一个切面」是不成立的。
+
+profile_name: 超声腹部常规（示例，须科室确认）
+version: "示例 v1"
+effective_from: "2020-01-01T00:00:00+00:00"
+active: true
+organ: 腹
+items:
+  - profile_item: 肝左叶
+    organ: 肝
+    required: true
+  - profile_item: 肝右叶
+    organ: 肝
+    required: true
+  - profile_item: 胆囊
+    organ: 胆囊
+    required: true
+  - profile_item: 脾
+    organ: 脾
+    required: true
+  - profile_item: 胰
+    organ: 胰
+    required: false
+
+---
+
+profile_name: 超声泌尿（示例，须科室确认）
+version: "示例 v1"
+effective_from: "2020-01-01T00:00:00+00:00"
+organ: 泌尿
+items:
+  - profile_item: 肾
+    organ: 肾
+    required: true
+  - profile_item: 膀胱
+    organ: 膀胱
+    required: true
+  - profile_item: 前列腺
+    organ: 前列腺
+    required: false

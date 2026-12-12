@@ -1,0 +1,5068 @@
+{
+  "_note": "跑批样例（Task 29）：500 条脱敏条目，编号一律 <EXAMPLE_*>；固定内容可复现。",
+  "accession": "<EXAMPLE_ACCESSION_BENCH>",
+  "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+  "study_uid": "<EXAMPLE_STUDY_BENCH>",
+  "profile_name": "超声腹部常规（跑批样例）",
+  "profile_items": [
+    {
+      "profile_item": "肝",
+      "organ": "肝",
+      "required": 1
+    },
+    {
+      "profile_item": "胆囊",
+      "organ": "胆囊",
+      "required": 1
+    },
+    {
+      "profile_item": "双肾",
+      "organ": "肾",
+      "required": 1
+    },
+    {
+      "profile_item": "胰",
+      "organ": "胰",
+      "required": 1
+    },
+    {
+      "profile_item": "脾",
+      "organ": "脾",
+      "required": 1
+    },
+    {
+      "profile_item": "髂窝",
+      "organ": "髂窝",
+      "required": 0
+    }
+  ],
+  "instances": [
+    {
+      "instance_uid": "<EXAMPLE_BENCH_INSTANCE_1>",
+      "series_uid": "<EXAMPLE_BENCH_SERIES_1>",
+      "series_description": "肝"
+    },
+    {
+      "instance_uid": "<EXAMPLE_BENCH_INSTANCE_2>",
+      "series_uid": "<EXAMPLE_BENCH_SERIES_2>",
+      "series_description": "胆囊"
+    },
+    {
+      "instance_uid": "<EXAMPLE_BENCH_INSTANCE_3>",
+      "series_uid": "<EXAMPLE_BENCH_SERIES_3>",
+      "series_description": "肾"
+    },
+    {
+      "instance_uid": "<EXAMPLE_BENCH_INSTANCE_4>",
+      "series_uid": "<EXAMPLE_BENCH_SERIES_4>",
+      "series_description": "胰"
+    },
+    {
+      "instance_uid": "<EXAMPLE_BENCH_INSTANCE_5>",
+      "series_uid": "<EXAMPLE_BENCH_SERIES_5>",
+      "series_description": "髂窝"
+    }
+  ],
+  "entries": [
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0001>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 0
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0002>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0003>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 10
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0004>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 22
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0005>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 24
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0006>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 32
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0007>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 43
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0008>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 46
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0009>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 54
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0010>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 65
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0011>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 68
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0012>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 75
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0013>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 88
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0014>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 91
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0015>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 98
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0016>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 110
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0017>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 112
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0018>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 120
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0019>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 132
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0020>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 134
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0021>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 142
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0022>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 153
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0023>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 156
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0024>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 164
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0025>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 175
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0026>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 178
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0027>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 185
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0028>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 198
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0029>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 201
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0030>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 208
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0031>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 220
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0032>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 222
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0033>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 230
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0034>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 242
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0035>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 244
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0036>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 252
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0037>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 263
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0038>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 266
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0039>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 274
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0040>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 285
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0041>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 288
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0042>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 295
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0043>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 308
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0044>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 311
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0045>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 318
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0046>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 330
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0047>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 332
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0048>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 340
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0049>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 352
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0050>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 354
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0051>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 362
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0052>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 373
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0053>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 376
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0054>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 384
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0055>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 395
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0056>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 398
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0057>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 405
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0058>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 418
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0059>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 421
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0060>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 428
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0061>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 440
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0062>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 442
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0063>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 450
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0064>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 462
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0065>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 464
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0066>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 472
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0067>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 483
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0068>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 486
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0069>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 494
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0070>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 505
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0071>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 508
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0072>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 515
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0073>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 528
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0074>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 531
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0075>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 538
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0076>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 550
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0077>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 552
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0078>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 560
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0079>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 572
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0080>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 574
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0081>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 582
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0082>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 593
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0083>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 596
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0084>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 604
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0085>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 615
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0086>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 618
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0087>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 625
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0088>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 638
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0089>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 641
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0090>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 648
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0091>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 660
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0092>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 662
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0093>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 670
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0094>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 682
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0095>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 684
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0096>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 692
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0097>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 703
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0098>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 706
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0099>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 714
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0100>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 725
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0101>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 728
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0102>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 735
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0103>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 748
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0104>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 751
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0105>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 758
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0106>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 770
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0107>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 772
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0108>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 780
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0109>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 792
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0110>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 794
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0111>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 802
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0112>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 813
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0113>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 816
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0114>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 824
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0115>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 835
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0116>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 838
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0117>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 845
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0118>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 858
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0119>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 861
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0120>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 868
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0121>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 880
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0122>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 882
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0123>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 890
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0124>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 902
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0125>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 904
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0126>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 912
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0127>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 923
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0128>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 926
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0129>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 934
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0130>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 945
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0131>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 948
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0132>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 955
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0133>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 968
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0134>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 971
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0135>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 978
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0136>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 990
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0137>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 992
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0138>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 1000
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0139>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1012
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0140>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1014
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0141>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 1022
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0142>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1033
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0143>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1036
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0144>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 1044
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0145>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1055
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0146>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1058
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0147>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 1065
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0148>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1078
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0149>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1081
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0150>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 1088
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0151>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1100
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0152>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1102
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0153>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 1110
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0154>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1122
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0155>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1124
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0156>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 1132
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0157>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1143
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0158>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1146
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0159>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 1154
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0160>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1165
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0161>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1168
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0162>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 1175
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0163>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1188
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0164>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1191
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0165>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 1198
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0166>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1210
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0167>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1212
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0168>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 1220
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0169>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1232
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0170>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1234
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0171>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 1242
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0172>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1253
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0173>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1256
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0174>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 1264
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0175>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1275
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0176>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1278
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0177>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 1285
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0178>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1298
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0179>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1301
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0180>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 1308
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0181>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1320
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0182>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1322
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0183>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 1330
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0184>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1342
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0185>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1344
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0186>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 1352
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0187>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1363
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0188>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1366
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0189>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 1374
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0190>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1385
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0191>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1388
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0192>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 1395
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0193>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1408
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0194>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1411
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0195>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 1418
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0196>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1430
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0197>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1432
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0198>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 1440
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0199>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1452
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0200>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1454
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0201>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 1462
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0202>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1473
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0203>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1476
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0204>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 1484
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0205>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1495
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0206>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1498
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0207>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 1505
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0208>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1518
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0209>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1521
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0210>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 1528
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0211>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1540
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0212>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1542
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0213>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 1550
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0214>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1562
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0215>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1564
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0216>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 1572
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0217>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1583
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0218>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1586
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0219>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 1594
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0220>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1605
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0221>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1608
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0222>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 1615
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0223>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1628
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0224>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1631
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0225>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 1638
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0226>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1650
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0227>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1652
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0228>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 1660
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0229>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1672
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0230>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1674
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0231>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 1682
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0232>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1693
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0233>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1696
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0234>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 1704
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0235>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1715
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0236>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1718
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0237>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 1725
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0238>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1738
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0239>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1741
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0240>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 1748
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0241>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1760
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0242>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1762
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0243>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 1770
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0244>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1782
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0245>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1784
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0246>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 1792
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0247>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1803
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0248>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1806
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0249>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 1814
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0250>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1825
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0251>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1828
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0252>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 1835
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0253>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1848
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0254>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1851
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0255>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 1858
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0256>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1870
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0257>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1872
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0258>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 1880
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0259>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1892
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0260>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1894
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0261>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 1902
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0262>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1913
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0263>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1916
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0264>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 1924
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0265>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1935
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0266>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1938
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0267>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 1945
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0268>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1958
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0269>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1961
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0270>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 1968
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0271>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1980
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0272>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 1982
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0273>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 1990
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0274>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2002
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0275>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2004
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0276>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 2012
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0277>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2023
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0278>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2026
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0279>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 2034
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0280>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2045
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0281>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2048
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0282>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 2055
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0283>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2068
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0284>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2071
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0285>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 2078
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0286>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2090
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0287>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2092
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0288>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 2100
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0289>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2112
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0290>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2114
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0291>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 2122
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0292>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2133
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0293>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2136
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0294>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 2144
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0295>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2155
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0296>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2158
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0297>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 2165
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0298>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2178
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0299>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2181
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0300>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 2188
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0301>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2200
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0302>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2202
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0303>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 2210
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0304>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2222
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0305>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2224
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0306>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 2232
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0307>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2243
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0308>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2246
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0309>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 2254
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0310>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2265
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0311>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2268
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0312>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 2275
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0313>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2288
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0314>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2291
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0315>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 2298
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0316>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2310
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0317>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2312
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0318>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 2320
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0319>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2332
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0320>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2334
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0321>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 2342
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0322>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2353
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0323>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2356
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0324>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 2364
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0325>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2375
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0326>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2378
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0327>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 2385
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0328>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2398
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0329>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2401
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0330>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 2408
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0331>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2420
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0332>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2422
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0333>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 2430
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0334>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2442
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0335>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2444
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0336>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 2452
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0337>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2463
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0338>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2466
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0339>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 2474
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0340>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2485
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0341>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2488
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0342>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 2495
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0343>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2508
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0344>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2511
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0345>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 2518
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0346>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2530
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0347>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2532
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0348>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 2540
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0349>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2552
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0350>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2554
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0351>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 2562
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0352>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2573
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0353>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2576
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0354>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 2584
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0355>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2595
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0356>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2598
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0357>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 2605
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0358>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2618
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0359>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2621
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0360>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 2628
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0361>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2640
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0362>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2642
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0363>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 2650
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0364>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2662
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0365>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2664
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0366>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 2672
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0367>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2683
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0368>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2686
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0369>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 2694
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0370>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2705
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0371>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2708
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0372>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 2715
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0373>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2728
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0374>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2731
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0375>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 2738
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0376>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2750
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0377>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2752
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0378>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 2760
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0379>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2772
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0380>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2774
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0381>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 2782
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0382>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2793
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0383>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2796
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0384>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 2804
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0385>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2815
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0386>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2818
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0387>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 2825
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0388>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2838
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0389>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2841
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0390>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 2848
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0391>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2860
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0392>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2862
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0393>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 2870
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0394>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2882
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0395>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2884
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0396>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 2892
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0397>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2903
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0398>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2906
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0399>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 2914
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0400>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2925
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0401>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2928
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0402>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 2935
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0403>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2948
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0404>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2951
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0405>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 2958
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0406>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2970
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0407>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2972
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0408>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 2980
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0409>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2992
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0410>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 2994
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0411>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 3002
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0412>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3013
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0413>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3016
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0414>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 3024
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0415>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3035
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0416>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3038
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0417>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 3045
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0418>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3058
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0419>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3061
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0420>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 3068
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0421>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3080
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0422>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3082
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0423>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 3090
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0424>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3102
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0425>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3104
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0426>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 3112
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0427>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3123
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0428>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3126
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0429>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 3134
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0430>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3145
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0431>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3148
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0432>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 3155
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0433>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3168
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0434>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3171
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0435>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 3178
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0436>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3190
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0437>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3192
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0438>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 3200
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0439>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3212
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0440>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3214
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0441>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 3222
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0442>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3233
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0443>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3236
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0444>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 3244
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0445>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3255
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0446>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3258
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0447>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 3265
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0448>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3278
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0449>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3281
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0450>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 3288
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0451>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3300
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0452>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3302
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0453>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 3310
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0454>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3322
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0455>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3324
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0456>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 3332
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0457>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3343
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0458>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3346
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0459>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 3354
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0460>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3365
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0461>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3368
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0462>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 3375
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0463>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3388
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0464>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3391
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0465>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 3398
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0466>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3410
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0467>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3412
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0468>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 3420
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0469>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3432
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0470>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3434
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0471>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 12.0 cm",
+      "measure_value": 12.0,
+      "unit": "cm",
+      "text_offset": 3442
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0472>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3453
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0473>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3456
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0474>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 12.3 cm",
+      "measure_value": 12.3,
+      "unit": "cm",
+      "text_offset": 3464
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0475>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3475
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0476>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3478
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0477>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 12.6 cm",
+      "measure_value": 12.6,
+      "unit": "cm",
+      "text_offset": 3485
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0478>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3498
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0479>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3501
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0480>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 12.9 cm",
+      "measure_value": 12.9,
+      "unit": "cm",
+      "text_offset": 3508
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0481>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3520
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0482>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3522
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0483>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 10.2 cm",
+      "measure_value": 10.2,
+      "unit": "cm",
+      "text_offset": 3530
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0484>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3542
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0485>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3544
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0486>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "肝径 10.5 cm",
+      "measure_value": 10.5,
+      "unit": "cm",
+      "text_offset": 3552
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0487>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胆囊",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3563
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0488>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "双肾：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3566
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0489>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胰厚 10.8 cm",
+      "measure_value": 10.8,
+      "unit": "cm",
+      "text_offset": 3574
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0490>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "髂窝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3585
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0491>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "肝：结构清晰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3588
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0492>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "胆囊大小 11.1 cm",
+      "measure_value": 11.1,
+      "unit": "cm",
+      "text_offset": 3595
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0493>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "双肾",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3608
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0494>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胰：回声均匀",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3611
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0495>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "髂窝宽 11.4 cm",
+      "measure_value": 11.4,
+      "unit": "cm",
+      "text_offset": 3618
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0496>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "肝",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3630
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0497>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "胆囊：外形正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3632
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0498>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "measure",
+      "entry_text": "左肾径 11.7 cm",
+      "measure_value": 11.7,
+      "unit": "cm",
+      "text_offset": 3640
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0499>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "organ",
+      "entry_text": "胰",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3652
+    },
+    {
+      "entry_id": "<EXAMPLE_BENCH_ENTRY_0500>",
+      "accession": "<EXAMPLE_ACCESSION_BENCH>",
+      "report_version_id": "<EXAMPLE_REPORT_VERSION_BENCH>",
+      "entry_kind": "finding",
+      "entry_text": "髂窝：大小正常",
+      "measure_value": null,
+      "unit": null,
+      "text_offset": 3654
+    }
+  ]
+}

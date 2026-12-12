@@ -1,0 +1,44 @@
+/* 设计令牌（参照 uis/UI_BASELINE.md 与 uis/ant-design/DESIGN.md 的三层令牌做法）
+   页面只引用变量，不在组件里写裸色值/裸字号/裸间距。字体族与状态色按 spec.md 视觉目标锁定。 */
+:root {
+  /* 中性层 */
+  --bg: #F4F6F8;
+  --panel: #FFFFFF;
+  --ink: #1B2733;
+  --ink-2: #5A6570;
+  --line: #E4E8EC;
+  /* 状态层（spec.md 指定，不改用机构默认主色） */
+  --state-pending: #8A94A0;   /* 待对照 */
+  --state-review: #E8A33D;    /* 待确认 */
+  --state-confirmed: #2E7D5B; /* 已确认 */
+  --state-written: #1F5FBF;   /* 已回写 */
+  --state-alert: #C0392B;     /* 缺项告警 */
+  --state-undecided: #8A94A0; /* 未判定，与待对照同档灰度、文字另标 */
+  /* 焦点环（WCAG 2.4.7）：与邻色对比 ≥3:1 */
+  --ring: #1F5FBF;
+  /* 字体族：中文无联网字体；等宽用于编号 */
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  /* 字号阶梯（中后台密度：正文 14px） */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  /* 间距（4 基数 / 8 主格） */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  /* 圆角与行高 */
+  --radius: 6px;
+  --row-h: 44px;
+  --gutter: 16px;
+  --thumb-w: 160px;
+  --thumb-h: 120px;
+  /* 动效（仅状态变化用，支持降级） */
+  --dur-1: 120ms;
+  --ease: cubic-bezier(.2,.8,.2,1);
+}

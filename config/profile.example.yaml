@@ -1,0 +1,32 @@
+# 切面清单（可编辑配置）
+# 口径须由超声科与质控员确认后落地；本文件不预设「标准切面共 N 个」这类数量结论。
+# 缺项判定只按这里列出的条目比对，条目数与清单不符时显式告警，不静默通过。
+
+profile_name: 肝胆胰脾（示例，须科室确认）
+organ: 腹部
+version: v1-example
+effective_from: 2026-01-01
+items:
+  - profile_item: 肝左叶
+    required: true
+  - profile_item: 肝右叶
+    required: true
+  - profile_item: 胆囊
+    required: true
+  - profile_item: 脾
+    required: true
+  - profile_item: 胰
+    required: false
+
+---
+profile_name: 泌尿（示例，须科室确认）
+organ: 泌尿
+version: v1-example
+effective_from: 2026-01-01
+items:
+  - profile_item: 肾
+    required: true
+  - profile_item: 膀胱
+    required: true
+  - profile_item: 前列腺
+    required: false
